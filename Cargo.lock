@@ -28,6 +28,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "foggy_forest"
+version = "0.1.0"
+
+[[package]]
 name = "fulminating_farmland"
 version = "0.1.0"
 dependencies = [
